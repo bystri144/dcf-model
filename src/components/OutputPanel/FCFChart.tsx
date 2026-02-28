@@ -19,7 +19,7 @@ export function FCFChart() {
           <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
           <XAxis dataKey="year" tick={{ fontSize: 11 }} label={{ value: 'Year', position: 'insideBottom', offset: -2, fontSize: 11 }} />
           <YAxis tick={{ fontSize: 11 }} />
-          <Tooltip formatter={(val: number) => val.toFixed(2)} />
+          <Tooltip formatter={(val) => Number(val).toFixed(2)} />
           <ReferenceLine y={0} stroke="#94a3b8" strokeDasharray="3 3" />
           <Line type="monotone" dataKey="fcf" stroke="#10b981" strokeWidth={2} dot={{ r: 3 }} />
         </LineChart>

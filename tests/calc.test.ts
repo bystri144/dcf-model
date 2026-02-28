@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { DEFAULT_INPUTS, type DCFInputs } from '../src/calc/types';
 import { projectRevenue } from '../src/calc/revenue';
-import { computeMargins, computeProjections } from '../src/calc/cashflow';
+import { computeMargins } from '../src/calc/cashflow';
 import { computeTerminalValue } from '../src/calc/terminal';
 import { computeDCF } from '../src/calc/dcf';
 import { validateInputs, validateRevenue } from '../src/calc/validation';

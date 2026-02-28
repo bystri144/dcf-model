@@ -27,7 +27,7 @@ export function PVContributionChart() {
           <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
           <XAxis dataKey="name" tick={{ fontSize: 10 }} />
           <YAxis tick={{ fontSize: 11 }} />
-          <Tooltip formatter={(val: number) => val.toFixed(2)} />
+          <Tooltip formatter={(val) => Number(val).toFixed(2)} />
           <Bar dataKey="value" radius={[4, 4, 0, 0]}>
             {data.map((entry, i) => (
               <Cell key={i} fill={entry.isTV ? '#6366f1' : '#3b82f6'} />

@@ -1,5 +1,5 @@
 import { createContext, useContext, useReducer, useMemo, type ReactNode } from 'react';
-import type { DCFInputs, DCFResult, ValidationMessage } from '../calc/types.js';
+import type { DCFInputs } from '../calc/types.js';
 import { DEFAULT_INPUTS } from '../calc/types.js';
 import { computeDCF, type DCFOutput } from '../calc/dcf.js';
 import { computeSensitivityGrid } from '../calc/sensitivity.js';
@@ -133,7 +133,7 @@ export function useDCF(): DCFContextValue {
 
 export function formatValue(
   value: number,
-  currency: string,
+  _currency: string,
   _units: string
 ): string {
   return new Intl.NumberFormat('en-US', {

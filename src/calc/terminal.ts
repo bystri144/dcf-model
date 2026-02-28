@@ -78,7 +78,7 @@ function computeExitMultiple(
   margins: number[],
   inputs: DCFInputs,
   N: number,
-  wacc: number,
+  _wacc: number,
   gT: number,
   discountFactor: number
 ): TerminalResult {
